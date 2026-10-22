@@ -49,10 +49,10 @@ if (ua.includes("Locket")) {
             profile_banner: true
         }),
         feature_discovery_popup_config: JSON.stringify({
-            tag: "LOCKET GOLD ALL FEATURES",
+            tag: "LOCKET GOLD ALL FEATURES BY ALEX",
             tag_gradient: true,
             tag_style: "gold_gradient",
-            title: "Locket Gold By Alex",
+            title: "Giới Thiệu Bạn Bè Cùng Sử Dụng Nha",
             feature_set: [
                 {
                     title: "Liên hệ Hỗ Trợ Insta: If.alex2k6",
@@ -60,7 +60,7 @@ if (ua.includes("Locket")) {
                     imageURL: "https://i.ibb.co/cKXLfHz7/L-n-Gold-R-i-C-ng-B-n-B.png"
                 }
             ],
-            primary_button_title: "Xong rồi nhé!",
+            primary_button_title: "Done - From Alex With Love ❤️",
             campaign: "locket_gold_welcome_v3",
             start_at: "2020-01-01T00:00:00",
             end_at: "2099-12-31T23:59:59",
@@ -96,7 +96,7 @@ if (ua.includes("Locket")) {
     // ============================================================
     // 3. CAMERA, VIDEO, FILTERS & UPLOAD QUALITY
     // ============================================================
-    var MY_VIDEO_DURATION = 45.0;
+    var MY_VIDEO_DURATION = 60.0;
     
     var cameraConfig = {
         gold_max_duration: MY_VIDEO_DURATION,
